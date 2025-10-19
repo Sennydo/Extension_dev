@@ -1,0 +1,22 @@
+{
+
+  "description": "DelGPT",
+  "manifest_version": 2,
+  "name": "DelGPT",
+  "version": "1.0",
+  "icons": {
+    "48": "icons/bolts.png"
+  },
+
+  "permissions": [
+    "activeTab"
+  ],
+
+  "browser_action": {
+    "default_icon": "icons/bolts.png",
+    "default_title": "DelGPT",
+    "default_popup": "popup/index.html"
+  }
+
+
+}
